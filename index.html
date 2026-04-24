@@ -5,169 +5,187 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royal Higher Life Christian Ministries (Outreach)</title>
     <link rel="stylesheet" href="Royal higherlife.css">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+  
     
 </head>
+
+
 <body>
 
-    <nav>
-        <img src="./royal log.jpeg" height="100px" width="100px" >
-        <ul>
-        <li><a href="#Home"> </a></li>
-        <li><a href="#Mission"> Missoin</a></li>
-        <li><a href="#Mission Project">Mission Project</a></li>
-        <li><a href="#Video">Video </a></li>
-        <li><a href="#Image">Image</a></li>
-        <li><a href="#Contact"> Contact  </a></li>
-        </ul>
-    </nav>
-
-       <section id="home">
-
-             <h1>Welcome to Royal Higher Life</h1>
-              <p>Royal Higher Life Christian Ministries (Outreach) 
-                is committed to spreading the Gospel of Jesus Christ through evangelism,
-              discipleship, and compassionate outreach.
-              From humble beginnings reaching children and communities,
-              the ministry continues to impact lives and bring hope to many.</p>
-       </section>
-
-        <section class="home-section">
-       <div class="home-container"> 
-        <div class="card">
-         
-
-         <h3>Mission Statement</h3>
-
-        <p>“To reach children, youth,
-         and communities with the Gospel of Jesus Christ
-         through evangelism and discipleship, 
-         raising people to live a higher life in Christ
-         and transforming commun
-         ities through the power of God.”</p>
-        
-       </div>
-
-            <div class="card">
-            
-                <h3>Vision Statement</h3>
-            
-                <p>“To raise a generation of believers who live the higher life of holiness in Christ
-                and impact their communities and nations through the power of the Gospel.”</p>
-        <div class="card single-card">
-        
-            <h3>What We Do</h3>
-        
-            <h4>Our ministry focuses on:</h4>
-        
-            <ul class="list">
-                <li>Evangelism</li>
-                <li>Village and Community Outreach</li>
-                <li>Ministry To The Traditional Rulers</li>
-                <li>Youth and Children Ministry</li>
-                <li>Teaching and Discipleship</li>
-                <li>Prayer and Spiritual Support</li>
-                <li>Organize seminars for ministers and church workers</li>
-            </ul>
-        
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./royal log.jpeg" alt="Logo">
         </div>
 
-       
-        <section id="CTA" class="cta-section">
-        
-            <div class="cta-container">
-        
-                <h2>Call to Action 🔥</h2>
-        
-                <p>
-                    Be part of what God is doing through Royal Higher Life Christian Ministries (Outreach).
-                </p>
-        
-                <div class="cta-buttons">
-        
-                    <a href="#" class="cta-btn">👉 Join the Mission</a>
-                    <a href="#" class="cta-btn">👉 Register for Our Next Outreach</a>
-                    <a href="#" class="cta-btn">👉 Become a Volunteer</a>
-                    <a href="#" class="cta-btn">👉 Request Prayer</a>
-                    <a href="#" class="cta-btn support">👉 Support</a>
-        
-                </div>
-        
-            </div>
-        
-        </section>
-        
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    
+        <ul class="nav-menu" id="navMenu">
+    
+            <li><a href="#" class="nav-link active" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-link" data-target="mission">Mission</a></li>
+            <li><a href="#" class="nav-link" data-target="mission-project">Mission Project</a></li>
+            <li><a href="#" class="nav-link" data-target="video">Video</a></li>
+            <li><a href="#" class="nav-link" data-target="image">Image</a></li>
+            <li><a href="#" class="nav-link" data-target="contact">Contact</a></li>
+    
+        </ul>
+    
+    </nav>
 
 
-<section id="Mission">
-          <div class="about-section">
 
-    <div class="overlay">
-         <h1>About Us</h1>
-          <p>Royal Higher Life Christian Ministries (Outreach) is a Christian outreach ministry dedicated to spreading the Gospel of Jesus Christ and raising people to live a victorious and holy life in Him.</p>
-    </div>
-    <div class="container">
+    
+    <section id="home" class="tab-content active">
 
-        <div class="card">
-            <h2>Mission</h2>
+        <div class="hero">
+            <h1>Welcome to Royal Higher Life</h1>
             <p>
-                           Royal Higher Life Christian Ministries (Outreach) is a Christian outreach ministry dedicated to spreading the Gospel
+                Royal Higher Life Christian Ministries (Outreach) is committed to spreading the Gospel of Jesus Christ
+                through evangelism, discipleship, and compassionate outreach.
+            </p>
+        </div>
+
+        
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Mission Statement</h3>
+                <p>
+                    “To reach children, youth, and communities with the Gospel of Jesus Christ through evangelism and
+                    discipleship, raising people to live a higher life in Christ.”
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Vision Statement</h3>
+                <p>
+                    “To raise a generation of believers who live the higher life of holiness in Christ and impact
+                    nations through the Gospel.”
+                </p>
+            </div>
+
+        </div>
+
+        
+        <div class="card single-card">
+            <h3>What We Do</h3>
+            <h4>Our ministry focuses on:</h4>
+
+            <ul>
+                <li>Evangelism</li>
+                <li>Community Outreach</li>
+                <li>Ministry to Traditional Rulers</li>
+                <li>Youth & Children Ministry</li>
+                <li>Teaching and Discipleship</li>
+                <li>Prayer & Spiritual Support</li>
+                <li>Seminars for Ministers</li>
+            </ul>
+        </div>
+
+        
+        <section class="cta">
+            <h2>Call to Action 🔥</h2>
+            <p>Be part of what God is doing through Royal Higher Life Ministries.</p>
+
+            <div class="cta-buttons">
+                <a href="#">Join the Mission</a>
+                <a href="#">Register Outreach</a>
+                <a href="#">Become Volunteer</a>
+                <a href="#">Request Prayer</a>
+                <a href="#" class="support">Support</a>
+            </div>
+        </section>
+
+    </section>
+
+   
+<section id="mission" class="tab-content hidden">
+    <div class="about-section">
+                <div class="overlay">
+                    <h1>About Us</h1>
+                    <p>Royal Higher Life Christian Ministries (Outreach) is a Christian outreach ministry dedicated to spreading the
+                        Gospel of Jesus Christ and raising people to live a victorious and holy life in Him.</p>
+                
+                <div class="container">
+                
+                    <div class="card">
+                        <h2>Mission</h2>
+                        <p>
+                            Royal Higher Life Christian Ministries (Outreach) is a Christian outreach ministry dedicated to spreading
+                            the Gospel
                             of Jesus Christ and raising people to live a victorious and holy life in Him.
-                            The ministry began with a burden to reach souls for Christ, starting with a small gathering of children in a sitting
+                            The ministry began with a burden to reach souls for Christ, starting with a small gathering of children in a
+                            sitting
                             room. What began as a simple fellowship grew into active evangelism,
-                            reaching people through street-to-street evangelism, youth ministry, and village outreach.Since its beginning in
+                            reaching people through street-to-street evangelism, youth ministry, and village outreach.Since its
+                            beginning in
                             1998 in Abeokuta,
-                            Ogun State Nigeria. The ministry has continued to take the Gospel beyond church walls into communities, streets, and
+                            Ogun State Nigeria. The ministry has continued to take the Gospel beyond church walls into communities,
+                            streets, and
                             villages,
-                            sharing the message of salvation and helping people grow spiritually through discipleship and teaching the Word of
+                            sharing the message of salvation and helping people grow spiritually through discipleship and teaching the
+                            Word of
                             God.
-                            With a growing burden for souls, the ministry extended it’s outreach to village evangelism in several communities
+                            With a growing burden for souls, the ministry extended it’s outreach to village evangelism in several
+                            communities
                             around Abeokuta.
-                            Ogun State. These included Alabata, Fojobayi, Ayeogun, Onisemo, Alata, Dopamu, Kobape, Ibara-rile, Isaga- Orile,
+                            Ogun State. These included Alabata, Fojobayi, Ayeogun, Onisemo, Alata, Dopamu, Kobape, Ibara-rile, Isaga-
+                            Orile,
                             Ilewo-orile, Sagamu.
-                            In Ibadan,Oyo State our outreach reaches places like Badeku, Adekanra, Olofa, Bioku, Elerumooke,Akinwande, Agbo,
+                            In Ibadan,Oyo State our outreach reaches places like Badeku, Adekanra, Olofa, Bioku, Elerumooke,Akinwande,
+                            Agbo,
                             Aba- Kutonu, Kupalo, Laboru,
                             Elewura, Eletu, Onipaanu, Aba-Osho, Adigbe, Gbalefa, Ojoku, Ajia, Lademo, Abule-elesu,
                             Jago,Ogunbumi,Alaase,Alagbede,Butubutu, Tadi, Abegunje
                             We are currently working In Osun State Iwo/Ikire area, villages like Onila, Onilu, Onigangan, Osunwoyin,
                             Akinola-Baase, Station.
-                            The mission of the ministry is to see lives transformed through salvation, sanctification, the baptism of the Holy
+                            The mission of the ministry is to see lives transformed through salvation, sanctification, the baptism of
+                            the Holy
                             Spirit, and the power of the Gospel.
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>Founder</h2>
-            
-            <p>The ministry was founded by a passionate servant of God with a burden to reach souls and raise disciples for Christ.
-                
-                With a heart for evangelism and spiritual growth, 
-                she began ministering to a small group of children in a humble setting.</p>
-            
-            <p>Through dedication to prayer, teaching the Word of God,
-                and evangelistic outreach, the ministry gradually expanded into street evangelism,
-                youth discipleship, and village outreach programs around Abeokuta and surrounding communities.</p>
-            
-            <p>The founder’s vision is to see people experience salvation,
-                grow in holiness, and live a higher life in Christ,
-                empowered by the Holy Spirit to impact their communities and the world.</p>
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>Vision Statement</h2>
-            <p>
-                “To raise a generation of believers who live the higher life of holiness in Christ
-                and impact their communities and nations through the power of the Gospel.”</p>
-                
-
-            </p>
-        </div>
-
+                        </p>
+                    
+        
     </div>
 
-</section>
+    <div class="card">
+        <h2>Founder</h2>
+    
+        <p>The ministry was founded by a passionate servant of God with a burden to reach souls and raise disciples for
+            Christ.
+    
+            With a heart for evangelism and spiritual growth,
+            she began ministering to a small group of children in a humble setting.</p>
+    
+        <p>Through dedication to prayer, teaching the Word of God,
+            and evangelistic outreach, the ministry gradually expanded into street evangelism,
+            youth discipleship, and village outreach programs around Abeokuta and surrounding communities.</p>
+    
+        <p>The founder’s vision is to see people experience salvation,
+            grow in holiness, and live a higher life in Christ,
+            empowered by the Holy Spirit to impact their communities and the world.</p>
+        </p>
+    </div>
+    
+    <div class="card">
+        <h2>Vision Statement</h2>
+        <p>
+            “To raise a generation of believers who live the higher life of holiness in Christ
+            and impact their communities and nations through the power of the Gospel.”</p>
+    
+    
+        </p>
+    </div> 
+    </section>
 
-<section id="Mission Project">
+<section id="mission-project" class="tab-content hidden"> 
+
     <div class="mission-container">
 
         <h1>Mission Project</h1>
@@ -229,14 +247,17 @@
 
     </div>
 </section>
-                
+
+
+   
     <section class="donation-container">
+    
         <form class="form-box">
     
-            <h1>Royal Higher Life Christian Ministries Outreach</h1>
+            <h1>Royal Higher Life Christian Ministries</h1>
             <p class="subtitle">Support the mission with your giving</p>
     
-            
+            <!-- AMOUNT -->
             <div class="form-group">
                 <label>Suggested Amount</label>
     
@@ -248,18 +269,16 @@
                     <button type="button" class="amount-btn" data-value="100">$100</button>
                 </div>
             </div>
-    
-            
+
+            <!-- CUSTOM AMOUNT -->
             <div class="form-group">
                 <label>Custom Amount</label>
                 <input type="number" id="customAmount" placeholder="Enter amount">
             </div>
-    
+   
             <div class="form-group">
                 <label>Currency</label>
                 <select id="currency">
-            
-                    
                     <option value="USD">USD - US Dollar</option>
                     <option value="EUR">EUR - Euro</option>
                     <option value="GBP">GBP - British Pound</option>
@@ -358,10 +377,7 @@
     </section>
 
 </section>
- 
-
-    <section id="Contact" class="contact-section">
-    
+<section id="contant" class="tab-content hidden">
         <div class="contact-container">
     
             <form class="contact-form">
@@ -514,9 +530,7 @@
     </section>
     
     
-    
-    <section id="video" class="video-section">
-
+    <section id="video" class="tab-cantent hidden">
         <h2 class="section-title">Our Videos</h2>
         <p class="section-subtitle">
             Watch moments of worship, teachings, and outreach from Royal Higher Life Christian Ministries.
@@ -605,8 +619,8 @@
     </section>
 
 
+<section id="image" class="tab-cantent hidden">
 
-<section id="Image" class="gallery-section">
 
     <h2 class="section-title">Our Gallery</h2>
 
@@ -976,4 +990,7 @@
         <p>© 2026 Royal Higher Life Christian Ministries. All rights reserved.</p>
     </div>
 </footer>
+<script src="royal.js"></script>
+
+</body>
 </html>
